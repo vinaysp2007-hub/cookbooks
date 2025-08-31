@@ -1,0 +1,357 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #fff9f3;
+  color: #222;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: linear-gradient(90deg, #ff6b35, #ffb86b);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+nav ul {
+  display: flex;
+  gap: 1rem;
+}
+nav ul li a {
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+nav ul li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+.theme-toggle {
+  cursor: pointer;
+  font-size: 1.3rem;
+  background: transparent;
+  border: none;
+  color: #fff;
+  transition: transform 0.3s;
+}
+.theme-toggle:hover {
+  transform: rotate(20deg);
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.hero-text {
+  max-width: 600px;
+}
+.hero-text h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #ff6b35;
+}
+.hero-text p {
+  color: #555;
+  margin-bottom: 1rem;
+}
+.hero input,
+.hero select,
+.hero button {
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin: 0.3rem 0;
+}
+.hero button {
+  background: #ff6b35;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.hero button:hover {
+  opacity: 0.9;
+}
+.hero-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* SECTIONS */
+section {
+  padding: 2rem;
+}
+h3 {
+  margin-bottom: 1rem;
+  color: #ff6b35;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.card {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.card-body {
+  padding: 1rem;
+}
+.card-body h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  color: #333;
+}
+.card-body p {
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 0.8rem;
+}
+.card-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+.card-actions button {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card-actions button:hover {
+  opacity: 0.9;
+}
+.fav-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(255, 255, 255, 0.85);
+  border: none;
+  padding: 6px 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.fav-btn:hover {
+  transform: scale(1.1);
+  background: #ff6b35;
+  color: #fff;
+}
+
+/* FOOTER */
+footer {
+  padding: 1rem 2rem;
+  background: #ff6b35;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+footer a {
+  margin-left: 1rem;
+  color: #fff;
+  transition: 0.3s;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-image img {
+    max-width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+/* DARK THEME */
+body.dark {
+  background: #1a1a1a;
+  color: #eee;
+}
+body.dark header {
+  background: linear-gradient(90deg, #222, #444);
+}
+body.dark .hero-text h2,
+body.dark h3 {
+  color: #ffb86b;
+}
+body.dark .card {
+  background: #2a2a2a;
+  color: #eee;
+}
+body.dark footer {
+  background: #222;
+}
+/* ---------------- RECIPES SECTION ---------------- */
+#recipes {
+  padding: 2rem;
+  background: #fff9f3;
+}
+
+#recipes h3 {
+  font-size: 1.8rem;
+  color: #ff6b35;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+#recipesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+/* CARD STYLING */
+#recipesGrid .card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+#recipesGrid .card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+#recipesGrid .card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+#recipesGrid .card img:hover {
+  transform: scale(1.05);
+}
+
+#recipesGrid .card-body {
+  padding: 1rem;
+}
+
+#recipesGrid .card-body h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+#recipesGrid .card-body p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 0.8rem;
+}
+
+/* CARD ACTION BUTTONS */
+#recipesGrid .card-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#recipesGrid .card-actions button {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #ff6b35;
+  color: #fff;
+  font-weight: 500;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#recipesGrid .card-actions button:hover {
+  background: #ff4e10;
+  transform: scale(1.05);
+}
+
+/* LOAD MORE BUTTON */
+#loadMore {
+  display: block;
+  margin: 2rem auto 0 auto;
+  padding: 0.8rem 2rem;
+  background: #ff6b35;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#loadMore:hover {
+  background: #ff4e10;
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+  #recipesGrid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+
+@media(max-width: 600px) {
+  #recipes h3 {
+    font-size: 1.5rem;
+  }
+  #loadMore {
+    width: 100%;
+  }
+}
